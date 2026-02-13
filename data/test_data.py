@@ -4,8 +4,8 @@
 # Negative test data for invalid post IDs
 INVALID_POST_IDS = [
     999999,
-    123456,
-    888888
+    "abc",
+    -1
 ]
 
 # Valid test data (optional future use)
